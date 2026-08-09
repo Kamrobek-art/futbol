@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+}
+h2{
+    text-align: center;
+    font-size: 50px; 
+    background-color: gold;
+    border-radius: 25px
+    
+}
+
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: green;
+    color: white;
+}
+
+tr:hover {
+    background-color: white
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white
+
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: green;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p {
+    font-size: 18px;
+}
+h4{
+    text-align: center;
+    font-size: 30px;
+    
+}
+.o{
+  color: black;
+  font-size: 35px;
+}
+.a{
+    width: 50%;
+}
+.d{
+    font-size: 30px;
+}
+
+button{
+    color: white;
+    background-color: green;
+    width: 200px;
+    padding: 10px;
+    margin: 8pxs;
+}
+
+
+
